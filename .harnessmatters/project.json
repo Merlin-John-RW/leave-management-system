@@ -1,0 +1,24 @@
+{
+  "schema": "harnessmatters.project/v1",
+  "product": "HarnessMatters",
+  "project_key": "Merlin-John-RW-leave-management-system",
+  "workspace_id": "1d1c4254-c6e1-4008-9b25-85a47506e7b2",
+  "workspace": {
+    "id": "1d1c4254-c6e1-4008-9b25-85a47506e7b2",
+    "name": "RW_HRMS_HM",
+    "label": "RW_HRMS_HM"
+  },
+  "associations": [],
+  "connector_id": "6e3ee2aa-2b2f-4906-ac1a-e674252f0b14",
+  "repo": {
+    "host": "github.com",
+    "full_name": "Merlin-John-RW/leave-management-system",
+    "default_branch": "main"
+  },
+  "elevated_at": "2026-12-01T10:06:58.486219+00:00",
+  "signature_class": "hm",
+  "context_ref": {
+    "pack_id": "",
+    "content_hash": "65571386d368bc4e"
+  }
+}
